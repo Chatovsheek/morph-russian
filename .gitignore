@@ -1,0 +1,4 @@
+dict.bin
+*.whl
+dictdata/
+*.bz2

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<dictionary version="0.92">
+  <lemmata>
+    <lemma id="1">
+      <l t="ёлка"><g v="NOUN"/><g v="inan"/><g v="femn"/></l>
+      <f t="ёлка"><g v="NOUN"/><g v="inan"/><g v="femn"/><g v="sing"/><g v="nomn"/></f>
+      <f t="ёлки"><g v="NOUN"/><g v="inan"/><g v="femn"/><g v="sing"/><g v="gent"/></f>
+      <f t="ёлки"><g v="NOUN"/><g v="inan"/><g v="femn"/><g v="plur"/><g v="nomn"/></f>
+      <f t="ёлку"><g v="NOUN"/><g v="inan"/><g v="femn"/><g v="sing"/><g v="accs"/></f>
+      <f t="ёлкой"><g v="NOUN"/><g v="inan"/><g v="femn"/><g v="sing"/><g v="ablt"/></f>
+    </lemma>
+    <lemma id="2">
+      <l t="читать"><g v="INFN"/><g v="impf"/><g v="tran"/></l>
+      <f t="читать"><g v="INFN"/><g v="impf"/><g v="tran"/></f>
+      <f t="читаю"><g v="VERB"/><g v="impf"/><g v="tran"/><g v="sing"/><g v="1per"/><g v="pres"/><g v="indc"/></f>
+      <f t="читает"><g v="VERB"/><g v="impf"/><g v="tran"/><g v="sing"/><g v="3per"/><g v="pres"/><g v="indc"/></f>
+      <f t="читал"><g v="VERB"/><g v="impf"/><g v="tran"/><g v="sing"/><g v="masc"/><g v="past"/><g v="indc"/></f>
+    </lemma>
+    <lemma id="3">
+      <l t="стол"><g v="NOUN"/><g v="inan"/><g v="masc"/></l>
+      <f t="стол"><g v="NOUN"/><g v="inan"/><g v="masc"/><g v="sing"/><g v="nomn"/></f>
+      <f t="стола"><g v="NOUN"/><g v="inan"/><g v="masc"/><g v="sing"/><g v="gent"/></f>
+      <f t="столе"><g v="NOUN"/><g v="inan"/><g v="masc"/><g v="sing"/><g v="loct"/></f>
+    </lemma>
+  </lemmata>
+</dictionary>
